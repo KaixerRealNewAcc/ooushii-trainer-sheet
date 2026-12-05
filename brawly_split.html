@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html><head>
+	<!-- Apply saved theme ASAP to avoid flash -->
+  <script>
+(() => {
+  const saved = localStorage.getItem('porydex-theme') || 'dark';
+  const root = document.documentElement;
+
+  root.classList.remove('dark-mode', 'theme-azure', 'theme-dex', 'theme-dark', 'theme-light');
+
+  if (saved === 'dark') {
+    root.classList.add('dark-mode');
+  } else if (saved === 'azure') {
+    root.classList.add('dark-mode', 'theme-azure');
+  } else if (saved === 'dex') {
+    root.classList.add('theme-dex');
+  }
+})();
+</script>
+
+	<meta charset="utf-8" />
+	<!--<link rel="icon" type="image/ico" href="images/favicon.ico">-->
+    <link rel="icon" type="image/gif" href="images/TYPE_NULL.png"  >
+	<title>Ooushii Trainer Sheet.</title>
+
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=IE8" />
+	<link rel="stylesheet" href="https://play.pokemonshowdown.com/style/font-awesome.css" />
+	<link rel="stylesheet" href="theme/panels.css" />
+	<link rel="stylesheet" href="theme/main.css" />
+	<link rel="stylesheet" href="theme/trainer_sheet.css" />
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<link rel="stylesheet" href="https://play.pokemonshowdown.com/style/utilichart.css?b359" />
+	<link rel="stylesheet" href="theme/pokedex.css" />
+
+	<!-- Workarounds for IE bugs to display trees correctly. -->
+	<!--[if lte IE 6]><style> li.tree { height: 1px; } </style><![endif]-->
+	<!--[if IE 7]><style> li.tree { zoom: 1; } </style><![endif]-->
+
+</head><body>
+    <div class="navbar">
+    <ul>
+        <li><a href="resources.html">Home</a></li>
+        <li>
+          <a href="roxanne_split.html">Roxanne (18)</a>
+          <div class="split-cap-dropdown">
+            <span>Aqua Grunt Petalburg Woods Lv. 14</span>
+          </div>
+        </li>
+        <li><a href="brawly_split.html">Whitney (27)</a></li>
+        <li><a href="wattson_split.html">Wattson (43)</a></li>
+        <li><a href="flannery_split.html">Flannery (57)</a>
+          <div class="split-cap-dropdown">
+            <span>Team Magma Leader Maxie (54)</span>
+          </div>
+    </ul>
+</div>
+<div class="container">
+<h1 class="location">Rusturf Tunnel</h1>
+<div class="line">
+</div>
+</div>
+<table class="content-table">
+<caption class="caption-content">Aqua Grunt</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="images/sprites/FROGADIER.png" alt=""></td>
+  <td><img src="images/sprites/LANTURN.png" alt=""></td>
+  <td><img src="images/sprites/KOMALA.png" alt=""></td>
+  <td><img src="images/sprites/CRAMORANT.png" alt=""></td>
+  <td><img src="images/sprites/.png" alt=""></td>
+  <td><img src="images/sprites/.png" alt=""></td>
+</tr>
+
+<tr> <!-- Species -->
+  <th>Frogadier</th>
+  <th>Lanturn</th>
+  <th>Komala</th>
+  <th>Cramorant</th>
+  <th></th>
+  <th></th>
+</tr>
+
+<tr> <!-- Level -->
+  <td>23</td>
+  <td>24</td>
+  <td>23</td>
+  <td>24</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Item -->
+  <td>Focus Sash</td>
+  <td>Leftovers</td>
+  <td>Miracl Seed</td>
+  <td>Wacan Berry</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Ability -->
+  <td>Protean</td>
+  <td>Volt Absorb</td>
+  <td>Sap Sipper</td>
+  <td>Gulp Missile</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Nature -->
+  <td>Hasty</td>
+  <td>Mild</td>
+  <td>Jolly</td>
+  <td>Naive</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 1 -->
+  <td>Scald</td>
+  <td>Flip Turn</td>
+  <td>Facade</td>
+  <td>Surf</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 2 -->
+  <td>Ice Punch</td>
+  <td>Parabolic Charge</td>
+  <td>Cut</td>
+  <td>Drill Peck</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 3 -->
+  <td>Grass Knot</td>
+  <td>Signal Beam</td>
+  <td>Sucker Punch</td>
+  <td>Stockpile</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 4 -->
+  <td>Quick Attack</td>
+  <td>Sucker Punch</td>
+  <td>Brick Break</td>
+  <td>Roost
+  </td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="container">
+<h1 class="location">Rustboro City</h1>
+<div class="line">
+</div>
+</div>
+<table class="content-table">
+<caption class="caption-content">Rustboro Rival (If Player Chose Snivy)</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="images/sprites/SIMISAGE.png" alt=""></td>
+  <td><img src="images/sprites/SNEASEL.png" alt=""></td>
+  <td><img src="images/sprites/SEAKING.png" alt=""></td>
+  <td><img src="images/sprites/HARIYAMA.png" alt=""></td>
+  <td><img src="images/sprites/FRAXURE.png" alt=""></td>
+  <td><img src="images/sprites/PIGNITE.png" alt=""></td>
+</tr>
+
+<tr> <!-- Species -->
+  <th>Simisage</th>
+  <th>Sneasel</th>
+  <th>Seaking</th>
+  <th>Hariyama</th>
+  <th>Fraxure</th>
+  <th>Pignite</th>
+</tr>
+
+<tr> <!-- Level -->
+  <td>25</td>
+  <td>24</td>
+  <td>24</td>
+  <td>23</td>
+  <td>24</td>
+  <td>25</td>
+</tr>
+
+<tr> <!-- Item -->
+  <td>Lum Berry</td>
+  <td>Clear Amulet</td>
+  <td>Rindo Berry</td>
+  <td>Leftovers</td>
+  <td>White Herb</td>
+  <td>Eviolite</td>
+</tr>
+
+<tr> <!-- Ability -->
+  <td>Protean</td>
+  <td>Inner Focus</td>
+  <td>Lighting Rod</td>
+  <td>Guts</td>
+  <td>Unnerve</td>
+  <td>Blaze</td>
+</tr>
+
+<tr> <!-- Nature -->
+  <td>Jolly</td>
+  <td>Jolly</td>
+  <td>Naive</td>
+  <td>Adamant</td>
+  <td>Adamant</td>
+  <td>Adamant</td>
+</tr>
+
+<tr> <!-- Move 1 -->
+  <td>Seed Bomb</td>
+  <td>Icicle Crash</td>
+  <td>Drill Peck</td>
+  <td>Brick Break</td>
+  <td>Iron Head</td>
+  <td>Flame Charge</td>
+</tr>
+
+<tr> <!-- Move 2 -->
+  <td>Brick Break</td>
+  <td>Night Slash</td>
+  <td>Scald</td>
+  <td>Throat Chop</td>
+  <td>Scale Shot</td>
+  <td>Stomping Tantrum</td>
+</tr>
+
+<tr> <!-- Move 3 -->
+  <td>Acrobatics</td>
+  <td>Low Kick</td>
+  <td>Parabolic Charge</td>
+  <td>Bullet Punch</td>
+  <td>Dragon Claw</td>
+  <td>Drain Punch</td>
+</tr>
+
+<tr> <!-- Move 4 -->
+  <td>Shadow Claw</td>
+  <td>Ice Shard</td>
+  <td>Substitute</td>
+  <td>Rock Slide</td>
+  <td>First Impression</td>
+  <td>Bulk Up</td>
+</tr>
+</tbody>
+</table>
+<table class="content-table">
+<caption class="caption-content">Rustboro Rival (If Player Chose Tepig)</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="images/sprites/SIMISEAR.png" alt=""></td>
+  <td><img src="images/sprites/GRIMER_A.png" alt=""></td>
+  <td><img src="images/sprites/ELECTRODE_H.png" alt=""></td>
+  <td><img src="images/sprites/HARIYAMA.png" alt=""></td>
+  <td><img src="images/sprites/SHELGON.png" alt=""></td>
+  <td><img src="images/sprites/DEWOTT.png" alt=""></td>
+</tr>
+
+<tr> <!-- Species -->
+  <th>Simisear</th>
+  <th>Alolan Grimer</th>
+  <th>Hisui Electrode</th>
+  <th>Hariyama</th>
+  <th>Shelgon</th>
+  <th>Dewott</th>
+</tr>
+
+<tr> <!-- Level -->
+  <td>24</td>
+  <td>25</td>
+  <td>24</td>
+  <td>23</td>
+  <td>24</td>
+  <td>25</td>
+</tr>
+
+<tr> <!-- Item -->
+  <td>Lum Berry</td>
+  <td>Weakness Policy</td>
+  <td>Occa Berry</td>
+  <td>Leftovers</td>
+  <td>Leftovers</td>
+  <td>Eviolite</td>
+</tr>
+
+<tr> <!-- Ability -->
+  <td>Protean</td>
+  <td>Poison Touch</td>
+  <td>Static</td>
+  <td>Guts</td>
+  <td>Intimidate</td>
+  <td>Swift Swim</td>
+</tr>
+
+<tr> <!-- Nature -->
+  <td>Naive</td>
+  <td>Adamant</td>
+  <td>Timid</td>
+  <td>Adamant</td>
+  <td>Jolly</td>
+  <td>Modest</td>
+</tr>
+
+<tr> <!-- Move 1 -->
+  <td>Flame Burst</td>
+  <td>Gunk Shot</td>
+  <td>Giga Drain</td>
+  <td>Brick Break</td>
+  <td>Dragon Claw</td>
+  <td>Scald</td>
+</tr>
+
+<tr> <!-- Move 2 -->
+  <td>Night Slash</td>
+  <td>Knock Off</td>
+  <td>Electro Ball</td>
+  <td>Throat Chop</td>
+  <td>Rock Slide</td>
+  <td>Dark Pulse</td>
+</tr>
+
+<tr> <!-- Move 3 -->
+  <td>Brick Break</td>
+  <td>Drain Punch</td>
+  <td>Rain Dance</td>
+  <td>Bullet Punch</td>
+  <td>First Impression</td>
+  <td>Ice Beam</td>
+</tr>
+
+<tr> <!-- Move 4 -->
+  <td>Grass Knot</td>
+  <td>Shadow Sneak</td>
+  <td>Self-Destruct</td>
+  <td>Rock Slide</td>
+  <td>Protect</td>
+  <td>Rain Dance</td>
+</tr>
+</tbody>
+</table>
+<table class="content-table">
+<caption class="caption-content">Rustboro Rival (If Player Chose Oshawott)</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="images/sprites/SIMIPOUR.png" alt=""></td>
+  <td><img src="images/sprites/KROKOROK.png" alt=""></td>
+  <td><img src="images/sprites/PLUSLE.png" alt=""></td>
+  <td><img src="images/sprites/HARIYAMA.png" alt=""></td>
+  <td><img src="images/sprites/SLIGGOO.png" alt=""></td>
+  <td><img src="images/sprites/SERVINE.png" alt=""></td>
+</tr>
+
+<tr> <!-- Species -->
+  <th>Simipour</th>
+  <th>Krokorok</th>
+  <th>Plusle</th>
+  <th>Hariyama</th>
+  <th>Sliggoo</th>
+  <th>Servine</th>
+</tr>
+
+<tr> <!-- Level -->
+  <td>25</td>
+  <td>24</td>
+  <td>24</td>
+  <td>23</td>
+  <td>24</td>
+  <td>25</td>
+</tr>
+
+<tr> <!-- Item -->
+  <td>Lum Berry</td>
+  <td>Expert Belt</td>
+  <td>Passho Berry</td>
+  <td>Leftovers</td>
+  <td>Toxic Orb</td>
+  <td>Eviolite</td>
+</tr>
+
+<tr> <!-- Ability -->
+  <td>Protean</td>
+  <td>Moxie</td>
+  <td>Lighting Rod</td>
+  <td>Guts</td>
+  <td>Poison Heal</td>
+  <td>Contrary</td>
+</tr>
+
+<tr> <!-- Nature -->
+  <td>Naive</td>
+  <td>Jolly</td>
+  <td>Jolly</td>
+  <td>Adamant</td>
+  <td>Calm</td>
+  <td>Timid</td>
+</tr>
+
+<tr> <!-- Move 1 -->
+  <td>Scald</td>
+  <td>Stomping Tantrum</td>
+  <td>Fire Punch</td>
+  <td>Brick Break</td>
+  <td>Dragon Pulse</td>
+  <td>Leaf Storm</td>
+</tr>
+
+<tr> <!-- Move 2 -->
+  <td>Ice Beam</td>
+  <td>Night Slash</td>
+  <td>Thunder Punch</td>
+  <td>Throat Chop</td>
+  <td>Scald</td>
+  <td>Hidden Power Ground</td>
+</tr>
+
+<tr> <!-- Move 3 -->
+  <td>Acrobatics</td>
+  <td>Aerial Ace</td>
+  <td>Brick Break</td>
+  <td>Bullet Punch</td>
+  <td>Sludge Bomb</td>
+  <td>Subsitute</td>
+</tr>
+
+<tr> <!-- Move 4 -->
+  <td>Shadow Claw</td>
+  <td>Bulk Up</td>
+  <td>Copycat</td>
+  <td>Rock Slide</td>
+  <td>Counter</td>
+  <td>Leech Seed</td>
+</tr>
+</tbody>
+</table>
+<div class="container">
+<h1 class="location">Route 106</h1>
+<div class="line">
+</div>
+</div>
+<table class="content-table">
+<caption class="caption-content">Ruin Maniac Elliot</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="images/sprites/SANDACONDA.png" alt=""></td>
+  <td><img src="images/sprites/LYCANROC_N.png" alt=""></td>
+  <td><img src="images/sprites/GLALIE.png" alt=""></td>
+  <td><img src="images/sprites/.png" alt=""></td>
+  <td><img src="images/sprites/.png" alt=""></td>
+  <td><img src="images/sprites/.png" alt=""></td>
+</tr>
+
+<tr> <!-- Species -->
+  <th>Sandaconda</th>
+  <th>Lycanroc</th>
+  <th>Glalie</th>
+  <th></th>
+  <th></th>
+  <th></th>
+</tr>
+
+<tr> <!-- Level -->
+  <td>23</td>
+  <td>23</td>
+  <td>23</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Item -->
+  <td>Rocky Helmet</td>
+  <td>Mirror Herb</td>
+  <td>Leftovers</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Ability -->
+  <td>Sand Spit</td>
+  <td>No Guard</td>
+  <td>Solid Rock</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Nature -->
+  <td>Adamant</td>
+  <td>Jolly</td>
+  <td>Naive</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 1 -->
+  <td>Bulldoze</td>
+  <td>Accelerock</td>
+  <td>Rock Slide</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 2 -->
+  <td>Rock Slide</td>
+  <td>Power Trip</td>
+  <td>Ice Fang</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 3 -->
+  <td>Ice Fang</td>
+  <td>Brick Break</td>
+  <td>Stomping Tantrum</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 4 -->
+  <td>Glare</td>
+  <td>Swagger</td>
+  <td>Freeze-Dry</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<div class="container">
+<h1 class="location">Dewford Gym</h1>
+<div class="line">
+</div>
+</div>
+<table class="content-table">
+<caption class="caption-content">School Kid Emma</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="images/sprites/MEOWSTIC_FEMALE.png" alt=""></td>
+  <td><img src="images/sprites/LICKITUNG.png" alt=""></td>
+  <td><img src="images/sprites/LOPUNNY.png" alt=""></td>
+  <td><img src="images/sprites/CLEFABLE.png" alt=""></td>
+  <td><img src="images/sprites/.png" alt=""></td>
+  <td><img src="images/sprites/.png" alt=""></td>
+</tr>
+
+<tr> <!-- Species -->
+  <th>Meowstic</th>
+  <th>Lickitung</th>
+  <th>Lopunny</th>
+  <th>Clefable</th>
+  <th></th>
+  <th></th>
+</tr>
+
+<tr> <!-- Level -->
+  <td>24</td>
+  <td>25</td>
+  <td>24</td>
+  <td>23</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Item -->
+  <td>Twisted Spoon</td>
+  <td>Leftovers</td>
+  <td>No Item</td>
+  <td>Berry Juice</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Ability -->
+  <td>Infiltrator</td>
+  <td>Thick Fat</td>
+  <td>Klutz</td>
+  <td>Magic Guard</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Nature -->
+  <td>Timid</td>
+  <td>Adamant</td>
+  <td>Jolly</td>
+  <td>Bold</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 1 -->
+  <td>Psybeam</td>
+  <td>Rollout</td>
+  <td>Secret Power</td>
+  <td>Draining Kiss</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 2 -->
+  <td>Dazzling Gleam</td>
+  <td>Stomp</td>
+  <td>Drain Punch</td>
+  <td>Air Slash</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 3 -->
+  <td>Shock Wave</td>
+  <td>Body Slam</td>
+  <td>Dizzy Punch</td>
+  <td>Shadow Ball</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 4 -->
+  <td>Snarl</td>
+  <td>Defense Curl</td>
+  <td>Bounce</td>
+  <td>Moonlight</td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<table class="content-table">
+<caption class="caption-content">Painter Hugh</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="images/sprites/SMEARGLE.png" alt=""></td>
+  <td><img src="images/sprites/ORICORIO.png" alt=""></td>
+  <td><img src="images/sprites/BRUXISH.png" alt=""></td>
+  <td><img src="images/sprites/.png" alt=""></td>
+  <td><img src="images/sprites/.png" alt=""></td>
+  <td><img src="images/sprites/.png" alt=""></td>
+</tr>
+
+<tr> <!-- Species -->
+  <th>Smeargle</th>
+  <th>Oricorio</th>
+  <th>Bruxish</th>
+  <th></th>
+  <th></th>
+  <th></th>
+</tr>
+
+<tr> <!-- Level -->
+  <td>25</td>
+  <td>24</td>
+  <td>25</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Item -->
+  <td>Focus Sash</td>
+  <td>Covert Cloak</td>
+  <td>Lum Berry</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Ability -->
+  <td>Technician</td>
+  <td>Dancer</td>
+  <td>Dazzling</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Nature -->
+  <td>Timid</td>
+  <td>Timid</td>
+  <td>Jolly</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 1 -->
+  <td>Spore</td>
+  <td>Revelation Dance</td>
+  <td>Psycho Cut</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 2 -->
+  <td>Stealth Rock</td>
+  <td>Air Slash</td>
+  <td>Flip Turn</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 3 -->
+  <td>Water Pulse</td>
+  <td>Roost</td>
+  <td>Crunch</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 4 -->
+  <td>Tri Attack</td>
+  <td>Icy Wind</td>
+  <td>Sleep Talk</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<table class="content-table">
+<caption class="caption-content">Bird Keeper Jarod</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="images/sprites/MOTHIM.png" alt=""></td>
+  <td><img src="images/sprites/MINIOR_SHIELD.png" alt=""></td>
+  <td><img src="images/sprites/FLAMIGO.png" alt=""></td>
+  <td><img src="images/sprites/GOLBAT.png" alt=""></td>
+  <td><img src="images/sprites/.png" alt=""></td>
+  <td><img src="images/sprites/.png" alt=""></td>
+</tr>
+
+<tr> <!-- Species -->
+  <th>Mothim</th>
+  <th>Minior</th>
+  <th>Flamigo</th>
+  <th>Golbat</th>
+  <th></th>
+  <th></th>
+</tr>
+
+<tr> <!-- Level -->
+  <td>24</td>
+  <td>25</td>
+  <td>24</td>
+  <td>24</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Item -->
+  <td>Custap Berry</td>
+  <td>White Herb</td>
+  <td>Lum Berry</td>
+  <td>Scope Lens</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Status/PreDamage -->
+  <td>Starts at 24% HP</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Ability -->
+  <td>Tinted Lens</td>
+  <td>Shields Down</td>
+  <td>Scrappy</td>
+  <td>Sniper</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Nature -->
+  <td>Relaxed</td>
+  <td>Naive</td>
+  <td>Jolly</td>
+  <td>Timid</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 1 -->
+  <td>Leech Life</td>
+  <td>Air Slash</td>
+  <td>Dual Wingbeat</td>
+  <td>Giga Drain</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 2 -->
+  <td>U-Turn</td>
+  <td>Rock Slide</td>
+  <td>Brick Break</td>
+  <td>Sludge Bomb</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 3 -->
+  <td>Dual Wingbeat</td>
+  <td>Stomping Tantrum</td>
+  <td>Liquidation</td>
+  <td>Air Slash</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr> <!-- Move 4 -->
+  <td>Giga Drain</td>
+  <td>Acrobatics</td>
+  <td>Low Kick</td>
+  <td>Hidden Power Fire</td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+</table>
+</body>
+</body>
+<table class="content-table">
+<caption class="caption-content">Leader Whitney -Level Cap is 43 When beaten-</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="images/sprites/PORYGON.png" alt=""></td>
+  <td><img src="images/sprites/TYPE_NULL.png" alt=""></td>
+  <td><img src="images/sprites/KECLEON.png" alt=""></td>
+  <td><img src="images/sprites/NOCTOWL.png" alt=""></td>
+  <td><img src="images/sprites/WIGGLYTUFF.png" alt=""></td>
+  <td><img src="images/sprites/MILTANK.png" alt=""></td>
+</tr>
+
+<tr> <!-- Species -->
+  <th>Porygon</th>
+  <th>Type: Null</th>
+  <th>Kecleon</th>
+  <th>Noctowl</th>
+  <th>Wigglytuff</th>
+  <th>Miltank</th>
+</tr>
+
+<tr> <!-- Level -->
+  <td>26</td>
+  <td>25</td>
+  <td>26</td>
+  <td>25</td>
+  <td>26</td>
+  <td>27</td>
+</tr>
+
+<tr> <!-- Item -->
+  <td>Eviolite</td>
+  <td>Silk Scarf</td>
+  <td>White Herb</td>
+  <td>Chesto Berry</td>
+  <td>Berry Juice</td>
+  <td>Leftovers</td>
+</tr>
+
+<tr> <!-- Ability -->
+  <td>Download</td>
+  <td>Battle Armor</td>
+  <td>Adaptability</td>
+  <td>Tinted Lens</td>
+  <td>Thick Fat</td>
+  <td>Leftovers</td>
+</tr>
+
+<tr> <!-- Nature -->
+  <td>Modest</td>
+  <td>Adamant</td>
+  <td>Jolly</td>
+  <td>Modest</td>
+  <td>Relaxed</td>
+  <td>Jolly</td>
+</tr>
+
+<tr> <!-- Move 1 -->
+  <td>Shock Wave</td>
+  <td>Headbutt</td>
+  <td>Secret Power</td>
+  <td>Air Slash</td>
+  <td>Body Slam</td>
+  <td>Body Slam</td>
+</tr>
+
+<tr> <!-- Move 2 -->
+  <td>Tri Attack</td>
+  <td>Shadow Claw</td>
+  <td>Feint Attack</td>
+  <td>Heat Wave</td>
+  <td>Water Pulse</td>
+  <td>Heart Stamp</td>
+</tr>
+
+<tr> <!-- Move 3 -->
+  <td>Psybeam</td>
+  <td>Brick Break</td>
+  <td>Brick Break</td>
+  <td>Psybeam</td>
+  <td>Discharge</td>
+  <td>Stomping Tantrum</td>
+</tr>
+
+<tr> <!-- Move 4 -->
+  <td>Thunder Wave</td>
+  <td>Flame Charge</td>
+  <td>Shadow Sneak</td>
+  <td>Roost</td>
+  <td>Dazzling Gleam</td>
+  <td>Milk Drink</td>
+</tr>
+</tbody>
+</table>
+</table>
+</body>
+</body>
+<script src="theme/split_item_sprites.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const select = document.getElementById('theme-select');
+  const root = document.documentElement;
+
+  if (!select) return;
+
+  // Sync dropdown with saved theme
+  const saved = localStorage.getItem('porydex-theme') || 'dark';
+  select.value = saved;
+
+  select.addEventListener('change', () => {
+    const theme = select.value;
+
+    root.classList.remove('dark-mode', 'theme-azure', 'theme-dex', 'theme-dark', 'theme-light');
+
+    if (theme === 'dark') {
+      root.classList.add('dark-mode');
+    } else if (theme === 'azure') {
+      root.classList.add('dark-mode', 'theme-azure');
+    } else if (theme === 'dex') {
+      root.classList.add('theme-dex');
+    }
+
+    localStorage.setItem('porydex-theme', theme);
+  });
+});
+</script>
+</html>
